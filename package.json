@@ -1,0 +1,18 @@
+{
+  "name": "monitor_tender",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.21.0" },
+  "scripts": {
+    "start": "node --use-system-ca --env-file-if-exists=.env src/main.ts",
+    "test:max": "npm run start -- test-max",
+    "test:max_tender": "npm run start -- test-max-tender",
+    "audit": "npm run start -- audit",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.11",
+    "typescript": "5.9.3"
+  }
+}
